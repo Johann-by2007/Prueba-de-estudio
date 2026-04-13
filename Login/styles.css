@@ -1,0 +1,93 @@
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #4ae396, #3fe45a);
+}
+
+/* Tarjeta */
+.card{
+    background:white;
+    width:350px;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+    text-align:center;
+}
+
+/* Título */
+.card h2{
+    margin-bottom:5px;
+}
+
+/* Subtítulo */
+.subtitulo{
+    color:gray;
+    font-size:14px;
+    margin-bottom:25px;
+}
+
+/* Labels */
+label{
+    display:block;
+    text-align:left;
+    margin-top:15px;
+    font-weight:bold;
+}
+
+/* Inputs */
+input{
+    width:100%;
+    padding:12px;
+    margin-top:5px;
+    border-radius:8px;
+    border:1px solid #ccc;
+    outline:none;
+}
+
+/* Focus */
+input:focus{
+    border:2px solid #4ae37d;
+}
+
+/* Link contraseña */
+.olvido{
+    display:block;
+    text-align:right;
+    margin-top:5px;
+    font-size:13px;
+    color:#e34a4a;
+    text-decoration:none;
+}
+
+/* Botón */
+button{
+    width:100%;
+    padding:12px;
+    margin-top:20px;
+    border:none;
+    border-radius:10px;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+    background: linear-gradient(135deg, #6ee34a, #3fe463);
+}
+
+button:hover{
+    opacity:0.8;
+}
+
+/* Registro */
+.registro{
+    margin-top:15px;
+    font-size:14px;
+}
+
+.registro a{
+    color:#7ae34a;
+    text-decoration:none;
+    font-weight:bold;
+}
